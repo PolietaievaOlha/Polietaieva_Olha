@@ -174,3 +174,5 @@ namespace JewelryFactoryApp
 }
 
 // Changes in branch_Olha
+
+// Second change in branch_Olha
