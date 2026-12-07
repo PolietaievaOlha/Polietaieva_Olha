@@ -172,3 +172,5 @@ namespace JewelryFactoryApp
         }
     }
 }
+
+// Changes in branch_Olha
